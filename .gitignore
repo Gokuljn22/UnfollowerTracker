@@ -1,0 +1,28 @@
+# build output
+bin/
+obj/
+TestResults/
+test-results/
+coverage/
+*.trx
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+# secrets and local configuration (never commit)
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+secrets.json
+appsettings.Local.json
+# node / mobile (later)
+node_modules/
+# local databases
+*.mdf
+*.ldf
