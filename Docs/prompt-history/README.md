@@ -16,6 +16,7 @@ Timing note: the assistant has no clock of its own; exact times are taken from t
 | [P-0007](P-0007.md) | 2026-12-10 | 15:51 | Architecture baseline (five principles) and Step 3 architecture design | Completed — proposals, awaiting owner approval |
 | [P-0008](P-0008.md) | 2026-12-10 | 16:11 | Owner decisions on Step 3; revised baseline, decision register, acceptance checklist | Completed — awaiting owner approval of next phase |
 | [P-0009](P-0009.md) | 2026-12-10 | 17:20 | Decisions Q-44…Q-49; SP-1/SP-2 executed; decision reviews; consolidated review | Completed with qualifications — awaiting owner review |
+| [P-0017](P-0017.md) | 2026-12-11 | 11:29 | Read-only comparison of main vs nested repository | Completed — cleanup awaits approval |
 | [P-0016](P-0016.md) | 2026-12-11 | 11:23 | A3 approved, gated on owner confirming SQL logins | Waiting for confirmation |
 | [P-0015](P-0015.md) | 2026-12-11 | 11:02 | Attach GitHub repo and push | Commits made; push blocked (403) |
 | [P-0014](P-0014.md) | 2026-12-11 | 10:10 | Phase A approval with conditions; pre-implementation package; A1 (code) and A2 | Completed through Checkpoint 1 (A1 code, A2) — awaiting owner review |
